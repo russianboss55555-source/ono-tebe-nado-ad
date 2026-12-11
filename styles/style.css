@@ -1,1 +1,289 @@
-/* место для вашего кода */
+:root {
+  --lot-width: 334px;
+  --lot-gap: 25px;
+  --section-inset: 24px;
+  --outer-inset: 50px;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr min-content 1fr;
+  align-items: center;
+  padding: 92px var(--outer-inset) 96px;
+}
+
+.header__links-list {
+  display: flex;
+  gap: 32px;
+  list-style: circle;
+}
+
+.header__links-list-item_no-bullit {
+  list-style: none;
+}
+
+.header__link,
+.footer__menu-link {
+  font-size: 18px;
+  text-underline-offset: 4px;
+}
+
+.header__link_active,
+.footer__menu-link_active {
+  text-decoration: none;
+}
+
+.header__logo {
+  display: block;
+  width: 148px;
+}
+
+.header__logo img {
+  display: block;
+  height: 105px;
+}
+
+.address {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 18px;
+  font-style: normal;
+  line-height: 1.35;
+}
+
+.address a {
+  text-underline-offset: 4px;
+}
+
+.header__address {
+  justify-self: end;
+  max-width: 240px;
+}
+
+.cover,
+.card {
+  position: relative;
+  isolation: isolate;
+  color: #fff;
+  background-color: #000;
+  background-position: center;
+  background-size: cover;
+}
+
+.overlay {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-color: rgb(0 0 0 / 60%);
+  pointer-events: none;
+}
+
+.cover {
+  min-height: 757px;
+  padding: 165px var(--outer-inset) 50px;
+  background-image: url("../images/cover.jpg");
+}
+
+.cover__title {
+  display: grid;
+  gap: 20px;
+  font-size: 100px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.aligned-text {
+  display: block;
+}
+
+.aligned-text_left {
+  text-align: left;
+}
+
+.aligned-text_center {
+  text-align: center;
+}
+
+.aligned-text_right {
+  text-align: right;
+}
+
+.no-letter-spacing {
+  letter-spacing: normal;
+}
+
+.cover__description {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-top: 106px;
+  font-size: 22px;
+  text-transform: uppercase;
+}
+
+.cover__description-text {
+  line-height: 1.2727;
+  word-spacing: 18px;
+}
+
+.bet-button {
+  flex: none;
+  border: 1px solid currentColor;
+  padding: 11px 31px;
+  color: inherit;
+  font: inherit;
+  line-height: 1.2273;
+  text-transform: inherit;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.lots {
+  margin: 180px var(--section-inset) 0;
+}
+
+.lots__heading,
+.about__title {
+  font-size: 40px;
+  line-height: 1.175;
+  text-transform: uppercase;
+}
+
+.lots__heading {
+  margin: 0 0 27px 40px;
+}
+
+.lots__card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--lot-gap);
+  list-style: none;
+}
+
+.lots__card-list-item {
+  display: flex;
+  flex: 0 0 var(--lot-width);
+  min-width: 0;
+}
+
+.card-link {
+  display: flex;
+  width: 100%;
+  text-decoration: none;
+}
+
+.card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 30px;
+  min-width: 0;
+  min-height: 596px;
+  padding: 48px 40px;
+  overflow-wrap: anywhere;
+}
+
+.card_type_film {
+  background-image: url("../images/card-lot-01.jpg");
+}
+
+.card_type_book {
+  background-image: url("../images/card-lot-02.jpg");
+}
+
+.card_type_picture {
+  background-image: url("../images/card-lot-03.jpg");
+}
+
+.card__title {
+  font-size: 22px;
+  line-height: 1.2;
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+
+.card__text {
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.lots__look-more-link {
+  display: inline-block;
+  margin: 30px 0 0 40px;
+  font-size: 20px;
+  line-height: 1.15;
+  text-underline-offset: 5px;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: var(--lot-width) minmax(0, 1fr);
+  column-gap: var(--lot-gap);
+  margin: 120px var(--section-inset) 0;
+  padding-top: 35px;
+}
+
+.about__logo {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background-color: #000;
+}
+
+.about__logo-image {
+  width: 148px;
+}
+
+.about__title {
+  margin-block: 100px;
+}
+
+.about__text {
+  display: grid;
+  gap: 24px;
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: start;
+  gap: 25px;
+  margin-top: 180px;
+  padding: 0 var(--outer-inset) 82px;
+}
+
+.footer__address {
+  max-width: 265px;
+}
+
+.footer__menu-list {
+  list-style: none;
+  text-align: center;
+}
+
+.footer__social-list {
+  display: flex;
+  justify-self: end;
+  gap: 48px;
+  list-style: none;
+}
+
+.footer__social-link {
+  display: block;
+  width: 48px;
+}
+
+.footer__social-link img {
+  display: block;
+}
